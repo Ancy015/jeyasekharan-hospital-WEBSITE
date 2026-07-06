@@ -94,6 +94,8 @@
   </div>
 </nav>
 
+<main id="main-content" role="main">
+
 <!-- ===== HERO SLIDER ===== -->
 <section id="home">
   <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
@@ -197,11 +199,11 @@
       </div>
     </div>
 
-    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
-      <span class="carousel-control-prev-icon"></span>
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" aria-label="Previous slide">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
     </button>
-    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
-      <span class="carousel-control-next-icon"></span>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" aria-label="Next slide">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
     </button>
   </div>
 </section>
@@ -649,28 +651,28 @@
           <h5 class="fw-bold mb-4">Patient Appointment Form</h5>
           <div class="row g-3">
             <div class="col-md-6">
-              <label class="form-label">Full Name <span class="text-danger">*</span></label>
-              <input type="text" class="form-control custom-input" id="patientName" placeholder="Your full name"/>
+              <label class="form-label" for="patientName">Full Name <span class="text-danger">*</span></label>
+              <input type="text" class="form-control custom-input" id="patientName" placeholder="Your full name" aria-label="Patient full name" aria-required="true"/>
               <div class="invalid-msg" id="nameErr"></div>
             </div>
             <div class="col-md-6">
-              <label class="form-label">Phone Number <span class="text-danger">*</span></label>
-              <input type="tel" class="form-control custom-input" id="patientPhone" placeholder="10-digit mobile number"/>
+              <label class="form-label" for="patientPhone">Phone Number <span class="text-danger">*</span></label>
+              <input type="tel" class="form-control custom-input" id="patientPhone" placeholder="10-digit mobile number" aria-label="Patient phone number" aria-required="true"/>
               <div class="invalid-msg" id="phoneErr"></div>
             </div>
             <div class="col-md-6">
-              <label class="form-label">Email Address</label>
-              <input type="email" class="form-control custom-input" id="patientEmail" placeholder="your@email.com"/>
+              <label class="form-label" for="patientEmail">Email Address</label>
+              <input type="email" class="form-control custom-input" id="patientEmail" placeholder="your@email.com" aria-label="Patient email address"/>
               <div class="invalid-msg" id="emailErr"></div>
             </div>
             <div class="col-md-6">
-              <label class="form-label">Preferred Date <span class="text-danger">*</span></label>
-              <input type="date" class="form-control custom-input" id="appointDate"/>
+              <label class="form-label" for="appointDate">Preferred Date <span class="text-danger">*</span></label>
+              <input type="date" class="form-control custom-input" id="appointDate" aria-label="Preferred appointment date" aria-required="true"/>
               <div class="invalid-msg" id="dateErr"></div>
             </div>
             <div class="col-md-6">
-              <label class="form-label">Department <span class="text-danger">*</span></label>
-              <select class="form-select custom-input" id="department">
+              <label class="form-label" for="department">Department <span class="text-danger">*</span></label>
+              <select class="form-select custom-input" id="department" aria-label="Select medical department" aria-required="true">
                 <option value="">Select Department</option>
                 <option>Cardiology</option>
                 <option>Obstetrics & Gynaecology</option>
@@ -690,12 +692,12 @@
               <div class="invalid-msg" id="deptErr"></div>
             </div>
             <div class="col-md-6">
-              <label class="form-label">Patient Age</label>
-              <input type="number" class="form-control custom-input" id="patientAge" placeholder="Age in years" min="0" max="120"/>
+              <label class="form-label" for="patientAge">Patient Age</label>
+              <input type="number" class="form-control custom-input" id="patientAge" placeholder="Age in years" min="0" max="120" aria-label="Patient age"/>
             </div>
             <div class="col-12">
-              <label class="form-label">Message / Symptoms</label>
-              <textarea class="form-control custom-input" rows="3" id="patientMsg" placeholder="Briefly describe your symptoms or reason for visit..."></textarea>
+              <label class="form-label" for="patientMsg">Message / Symptoms</label>
+              <textarea class="form-control custom-input" rows="3" id="patientMsg" placeholder="Briefly describe your symptoms or reason for visit..." aria-label="Patient message or symptoms"></textarea>
             </div>
             <div class="col-12">
               <button class="btn btn-primary-custom w-100 py-3 fw-semibold" onclick="submitForm()">
@@ -722,7 +724,7 @@
     <div class="row g-4">
       <div class="col-lg-8">
         <div class="map-wrap rounded-3 overflow-hidden shadow">
-          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3946.5!2d77.4120!3d8.1833!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b04ef7e5b5f57e9%3A0x5e4c98b7ab7e5cb8!2sNagercoil%2C%20Tamil%20Nadu%20629003!5e0!3m2!1sen!2sin!4v1700000000000" width="100%" height="400" style="border:0" allowfullscreen loading="lazy"></iframe>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3946.5!2d77.4120!3d8.1833!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b04ef7e5b5f57e9%3A0x5e4c98b7ab7e5cb8!2sNagercoil%2C%20Tamil%20Nadu%20629003!5e0!3m2!1sen!2sin!4v1700000000000" width="100%" height="400" style="border:0" title="Dr. Jeyasekharan Hospital Location Map" aria-label="Google Maps showing hospital location" allowfullscreen loading="lazy"></iframe>
         </div>
       </div>
       <div class="col-lg-4">
@@ -753,6 +755,7 @@
     </div>
   </div>
 </section>
+</main>
 
 <!-- FOOTER -->
 <footer class="footer-main pt-5 pb-0">
@@ -768,10 +771,10 @@
         </div>
         <p class="footer-desc">An NABH accredited and ISO 9001:2015 & ISO 14001:2015 certified multispeciality hospital providing quality healthcare since 1965.</p>
         <div class="footer-social mt-3 d-flex gap-3">
-          <a href="https://www.facebook.com/jeyasekharanmedicaltrust/" target="_blank" class="fsoc-icon"><i class="bi bi-facebook"></i></a>
-          <a href="https://www.instagram.com/jeyasekharanhospital/" target="_blank" class="fsoc-icon"><i class="bi bi-instagram"></i></a>
-          <a href="https://www.youtube.com/channel/UCXsEXbLbrmm929hSA92IchA" target="_blank" class="fsoc-icon"><i class="bi bi-youtube"></i></a>
-          <a href="https://x.com/jmt_news" target="_blank" class="fsoc-icon"><i class="bi bi-twitter-x"></i></a>
+          <a href="https://www.facebook.com/jeyasekharanmedicaltrust/" target="_blank" class="fsoc-icon" aria-label="Visit our Facebook page"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+          <a href="https://www.instagram.com/jeyasekharanhospital/" target="_blank" class="fsoc-icon" aria-label="Visit our Instagram page"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+          <a href="https://www.youtube.com/channel/UCXsEXbLbrmm929hSA92IchA" target="_blank" class="fsoc-icon" aria-label="Visit our YouTube channel"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+          <a href="https://x.com/jmt_news" target="_blank" class="fsoc-icon" aria-label="Visit our X social profile"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
         </div>
       </div>
       <div class="col-sm-6 col-lg-2">
